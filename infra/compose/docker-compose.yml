@@ -67,7 +67,7 @@ x-environnement-app: &environnement-app
 
 services:
   db:
-    image: mariadb:11.8
+    image: mariadb:13.1
     restart: unless-stopped
     logging: *journal
     networks: [interne]
