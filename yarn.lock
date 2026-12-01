@@ -167,9 +167,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@apollo/server@npm:^5.5.1":
-  version: 5.5.1
-  resolution: "@apollo/server@npm:5.5.1"
+"@apollo/server@npm:^5.5.2":
+  version: 5.5.2
+  resolution: "@apollo/server@npm:5.5.2"
   dependencies:
     "@apollo/cache-control-types": "npm:^1.0.3"
     "@apollo/server-gateway-interface": "npm:^2.0.0"
@@ -181,7 +181,9 @@ __metadata:
     "@apollo/utils.logger": "npm:^3.0.0"
     "@apollo/utils.usagereporting": "npm:^2.1.0"
     "@apollo/utils.withrequired": "npm:^3.0.0"
-    "@graphql-tools/schema": "npm:^10.0.0"
+    "@graphql-tools/merge": "npm:^9.1.1 <9.2.5"
+    "@graphql-tools/schema": "npm:^10.0.0 <10.1.2"
+    "@graphql-tools/utils": "npm:^10.9.1 || ^11.0.0 || >=12.0.0 <12.0.2"
     async-retry: "npm:^1.2.1"
     body-parser: "npm:^2.2.2"
     content-type: "npm:^1.0.5"
@@ -193,7 +195,7 @@ __metadata:
     whatwg-mimetype: "npm:^4.0.0"
   peerDependencies:
     graphql: ^16.11.0
-  checksum: 10/d70ea5287ca3a62604f458924a6b77c6b99803d88228d7e01a0e89d1d29cf2a0e5af0d854ed847a3a453730bf9b44620620efc687b298582d4a48aa5db1b9073
+  checksum: 10/b55339d50bd6f2f5c890c7ddc1fc4ddd96d51f5567ab624c5d202ffb641f933d219b5e850a9f0f4f7ad8f353387c879948236bc5858b84f29e82f6a42f958a1f
   languageName: node
   linkType: hard
 
@@ -663,9 +665,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@better-auth/core@npm:1.7.27":
-  version: 1.7.27
-  resolution: "@better-auth/core@npm:1.7.27"
+"@better-auth/core@npm:1.7.28":
+  version: 1.7.28
+  resolution: "@better-auth/core@npm:1.7.28"
   dependencies:
     "@standard-schema/spec": "npm:^1.1.0"
     zod: "npm:^4.5.4"
@@ -680,67 +682,67 @@ __metadata:
   peerDependenciesMeta:
     "@opentelemetry/api":
       optional: true
-  checksum: 10/be296a88096773458ec701015ee36dbbc874c80c5ebbeca2a00363fc4e13cd30ea9b856a451874abfd0f3cf1b3c42188a01f1a6bbf7d9067e18046c5199ab0c9
+  checksum: 10/48f120235bfa70d94c227332d9b89675c394eacb1ba9c6c72c1f0ae31edaefc6eac9c8734693204ea5b84ec401a36a68237702808dd1e585a6baaed049e48036
   languageName: node
   linkType: hard
 
-"@better-auth/drizzle-adapter@npm:1.7.27":
-  version: 1.7.27
-  resolution: "@better-auth/drizzle-adapter@npm:1.7.27"
+"@better-auth/drizzle-adapter@npm:1.7.28":
+  version: 1.7.28
+  resolution: "@better-auth/drizzle-adapter@npm:1.7.28"
   peerDependencies:
-    "@better-auth/core": ^1.7.27
+    "@better-auth/core": ^1.7.28
     "@better-auth/utils": ^0.4.2 || ^0.5.0
     drizzle-orm: ^0.45.2 || >=1.0.0-rc.1 <2.0.0
   peerDependenciesMeta:
     drizzle-orm:
       optional: true
-  checksum: 10/68a54979c16535a36d51703d0d1d50f057d5d76e3b67e6bf1e9938cb3edea04c4ae6f7e003d4a0eba0d46b3f9cadb23f5f3bbcbdaa064a4234cdc57140b45232
+  checksum: 10/bad58a3228be7656884167105b5668fb225a9a2de6efcdd2e4eca802b6261ccb243fa0386671a93604f70ca1186bf2fed5a1ad86448ea96d218aee46ddd8957c
   languageName: node
   linkType: hard
 
-"@better-auth/kysely-adapter@npm:1.7.27":
-  version: 1.7.27
-  resolution: "@better-auth/kysely-adapter@npm:1.7.27"
+"@better-auth/kysely-adapter@npm:1.7.28":
+  version: 1.7.28
+  resolution: "@better-auth/kysely-adapter@npm:1.7.28"
   peerDependencies:
-    "@better-auth/core": ^1.7.27
+    "@better-auth/core": ^1.7.28
     "@better-auth/utils": ^0.4.2 || ^0.5.0
     kysely: ^0.28.17 || ^0.29.0
   peerDependenciesMeta:
     kysely:
       optional: true
-  checksum: 10/ca9c64b278c2d14f0515d75443412b5409c2f12bfd357578af82857ba2d90a23fe459528f9fae4dd2c4cb752fb97f1c0fd27d8bcf854b9f8127687d247d5451e
+  checksum: 10/aca6c76ddcff1e953cae02928d4c6a7ccf12cf4d97b8f31b129ba9f19f4fd8069ec90ccc4386d04a6fb89de72891552074eb2e0581bd519cdf178b0d37a90770
   languageName: node
   linkType: hard
 
-"@better-auth/memory-adapter@npm:1.7.27":
-  version: 1.7.27
-  resolution: "@better-auth/memory-adapter@npm:1.7.27"
+"@better-auth/memory-adapter@npm:1.7.28":
+  version: 1.7.28
+  resolution: "@better-auth/memory-adapter@npm:1.7.28"
   peerDependencies:
-    "@better-auth/core": ^1.7.27
+    "@better-auth/core": ^1.7.28
     "@better-auth/utils": ^0.4.2 || ^0.5.0
-  checksum: 10/c9ff2d88530dc617a1fe7c24958ebf97035dda3bb2ec9859bbf44a46e1df674f980044a1df2c2c9b73d817ade78f6c9501ac3a0b6fc4928af52f3d1a95966f46
+  checksum: 10/193400fb796aeb57061d3dcd2ee917ee9bc403805a5d16a5c1f48bf9fc1796bb9cdb15d4ea071ad0e48d441fe6ccbfe2f9111f3649fdc6613cb402fdcd3969ac
   languageName: node
   linkType: hard
 
-"@better-auth/mongo-adapter@npm:1.7.27":
-  version: 1.7.27
-  resolution: "@better-auth/mongo-adapter@npm:1.7.27"
+"@better-auth/mongo-adapter@npm:1.7.28":
+  version: 1.7.28
+  resolution: "@better-auth/mongo-adapter@npm:1.7.28"
   peerDependencies:
-    "@better-auth/core": ^1.7.27
+    "@better-auth/core": ^1.7.28
     "@better-auth/utils": ^0.4.2 || ^0.5.0
     mongodb: ^6.0.0 || ^7.0.0
   peerDependenciesMeta:
     mongodb:
       optional: true
-  checksum: 10/408310f49bad3c0391b8410d47eeddd818cb373c13cfee5d83c11057a218d42969f0b5b70d4fafd4f2a51ea2becd8c646ec232f72b61c3aa9ac0a40ddcf9e4e5
+  checksum: 10/c85409875673f91feeeb3b8bac918c0a2eb0a9829d9436cd4ea84ac0a2a5694438796dc18d59fd7f6acdace9fbe324b8b1bcca99eb25c1cc73cd28538d0f86d8
   languageName: node
   linkType: hard
 
-"@better-auth/prisma-adapter@npm:1.7.27":
-  version: 1.7.27
-  resolution: "@better-auth/prisma-adapter@npm:1.7.27"
+"@better-auth/prisma-adapter@npm:1.7.28":
+  version: 1.7.28
+  resolution: "@better-auth/prisma-adapter@npm:1.7.28"
   peerDependencies:
-    "@better-auth/core": ^1.7.27
+    "@better-auth/core": ^1.7.28
     "@better-auth/utils": ^0.4.2 || ^0.5.0
     "@prisma/client": ^5.0.0 || ^6.0.0 || ^7.0.0
     prisma: ^5.0.0 || ^6.0.0 || ^7.0.0
@@ -749,18 +751,18 @@ __metadata:
       optional: true
     prisma:
       optional: true
-  checksum: 10/f5d245e14729b4e89138e4964998e2d4297a8a7316f0e067cd7a7aec6aabea19c3ede6feeacb6eb5eb4989d96a8d9f8f4ee245b5b7080a112320255adab138dc
+  checksum: 10/25e29f7124636731777932e76700962d6135df52c4d13a404f0f2d88d8535b7ad687db15b216bfff30ee5927e414e327fa01c8997bc8f27336ba8bcdcf85603d
   languageName: node
   linkType: hard
 
-"@better-auth/telemetry@npm:1.7.27":
-  version: 1.7.27
-  resolution: "@better-auth/telemetry@npm:1.7.27"
+"@better-auth/telemetry@npm:1.7.28":
+  version: 1.7.28
+  resolution: "@better-auth/telemetry@npm:1.7.28"
   peerDependencies:
-    "@better-auth/core": ^1.7.27
+    "@better-auth/core": ^1.7.28
     "@better-auth/utils": ^0.4.2 || ^0.5.0
     "@better-fetch/fetch": 1.3.3
-  checksum: 10/dcb46f42777360936282ca1a6aa7ff344e5224be6982aa4763e5638d0ca6af132ab83c59663d201c4846a787a23e789f9860182f9c6a6032e7baf308da5f866d
+  checksum: 10/c30bd0d51ac6095513d03591d660367f6e198a69a358bdc927fb023128578c661dc7ed59b96436725deae81b2137f6bc52d9925b2e5f2d1c0dc933f67c0bbf60
   languageName: node
   linkType: hard
 
@@ -1880,7 +1882,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@graphql-tools/merge@npm:^9.2.4":
+"@graphql-tools/merge@npm:^9.1.1 <9.2.5, @graphql-tools/merge@npm:^9.2.4":
   version: 9.2.4
   resolution: "@graphql-tools/merge@npm:9.2.4"
   dependencies:
@@ -1928,20 +1930,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@graphql-tools/schema@npm:^10.0.0, @graphql-tools/schema@npm:^10.1.3, @graphql-tools/schema@npm:^10.1.5":
-  version: 10.1.5
-  resolution: "@graphql-tools/schema@npm:10.1.5"
-  dependencies:
-    "@graphql-tools/merge": "npm:^9.2.8"
-    "@graphql-tools/utils": "npm:^12.1.0"
-    tslib: "npm:^2.4.0"
-  peerDependencies:
-    graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
-  checksum: 10/e1186178bfcc585a44d31e0293d58bbea8e3a1f4699f29a7d66bc554432d00f6fbc06be9f63496e9b42f31e2344176a8ff8135cd55405093cf0a58cc80985cd3
-  languageName: node
-  linkType: hard
-
-"@graphql-tools/schema@npm:^10.1.1":
+"@graphql-tools/schema@npm:^10.0.0 <10.1.2, @graphql-tools/schema@npm:^10.1.1":
   version: 10.1.1
   resolution: "@graphql-tools/schema@npm:10.1.1"
   dependencies:
@@ -1951,6 +1940,19 @@ __metadata:
   peerDependencies:
     graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
   checksum: 10/a837fa92bed1e0d6335b0e2068451ef15dce91a73b1c48b45b396b254fddb95f03930dc088f45942942d05adb7946d744deab5649a09b1d964d2abf8bc9929fd
+  languageName: node
+  linkType: hard
+
+"@graphql-tools/schema@npm:^10.1.3, @graphql-tools/schema@npm:^10.1.5":
+  version: 10.1.5
+  resolution: "@graphql-tools/schema@npm:10.1.5"
+  dependencies:
+    "@graphql-tools/merge": "npm:^9.2.8"
+    "@graphql-tools/utils": "npm:^12.1.0"
+    tslib: "npm:^2.4.0"
+  peerDependencies:
+    graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
+  checksum: 10/e1186178bfcc585a44d31e0293d58bbea8e3a1f4699f29a7d66bc554432d00f6fbc06be9f63496e9b42f31e2344176a8ff8135cd55405093cf0a58cc80985cd3
   languageName: node
   linkType: hard
 
@@ -1973,6 +1975,20 @@ __metadata:
   peerDependencies:
     graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
   checksum: 10/310c92f996e56a0b0431f5fa5633f21fc720173d1b4ad9b998c0921fc2cbf0c1666af02d88a7eb6c81150352e17fa008bfe7518cff84b3a294ae0b09d5bf3e75
+  languageName: node
+  linkType: hard
+
+"@graphql-tools/utils@npm:^10.9.1 || ^11.0.0 || >=12.0.0 <12.0.2":
+  version: 12.0.1
+  resolution: "@graphql-tools/utils@npm:12.0.1"
+  dependencies:
+    "@graphql-typed-document-node/core": "npm:^3.1.1"
+    "@whatwg-node/promise-helpers": "npm:^1.0.0"
+    cross-inspect: "npm:1.0.1"
+    tslib: "npm:^2.4.0"
+  peerDependencies:
+    graphql: ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
+  checksum: 10/05d73a1963522896d8f4824627a8a316cd2b2a2de258c43eff6b92e93ded150875c0b31b1c209b0b1452b29447083df74246015686dc3ab0924ac1b5c26c532c
   languageName: node
   linkType: hard
 
@@ -3021,113 +3037,113 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@milkdown/core@npm:7.23.0, @milkdown/core@npm:^7.23.0":
-  version: 7.23.0
-  resolution: "@milkdown/core@npm:7.23.0"
+"@milkdown/core@npm:7.23.1, @milkdown/core@npm:^7.23.1":
+  version: 7.23.1
+  resolution: "@milkdown/core@npm:7.23.1"
   dependencies:
-    "@milkdown/ctx": "npm:7.23.0"
-    "@milkdown/exception": "npm:7.23.0"
-    "@milkdown/prose": "npm:7.23.0"
-    "@milkdown/transformer": "npm:7.23.0"
+    "@milkdown/ctx": "npm:7.23.1"
+    "@milkdown/exception": "npm:7.23.1"
+    "@milkdown/prose": "npm:7.23.1"
+    "@milkdown/transformer": "npm:7.23.1"
     remark-parse: "npm:^11.0.0"
     remark-stringify: "npm:^11.0.0"
     unified: "npm:^11.0.3"
-  checksum: 10/f513b78ce30da750fdc70d2a389654a93b5b0b3390dc3cb319a79a5cd745a5443e3868611f559fe54c7a98140db46b12dfb3251512552807606e1bb0520034a0
+  checksum: 10/f2859af817d6f0b1d328c0b9d5de2e3e1aac7659f49ed727048c1db12b42ab6138273fea079ed0a9086f4013ac5ba361880e25b858e0821a921157f1091e054f
   languageName: node
   linkType: hard
 
-"@milkdown/ctx@npm:7.23.0, @milkdown/ctx@npm:^7.23.0":
-  version: 7.23.0
-  resolution: "@milkdown/ctx@npm:7.23.0"
+"@milkdown/ctx@npm:7.23.1, @milkdown/ctx@npm:^7.23.1":
+  version: 7.23.1
+  resolution: "@milkdown/ctx@npm:7.23.1"
   dependencies:
-    "@milkdown/exception": "npm:7.23.0"
-  checksum: 10/defc1b5cc0e6de2a64dbb1758494a7672f59b778d31896955cec92f52e640c21627cd93c831b5b81c9128eb6974b6c5e66946ec4617886a1f0062538caf5949f
+    "@milkdown/exception": "npm:7.23.1"
+  checksum: 10/0f2017b9f8cd7c7ca46021c3763be3830be323ebfebb40b7bc910a2e16b42637f921a9d90d2a363f35218de43e35c508863e9f2c5f6fc8fd0ab5bb9419f14414
   languageName: node
   linkType: hard
 
-"@milkdown/exception@npm:7.23.0":
-  version: 7.23.0
-  resolution: "@milkdown/exception@npm:7.23.0"
-  checksum: 10/f4a019dacd0aaaa0e2a2faec7b072ad605ea464a52932d730680f34bd8fa95bc2f3e568ca4f8309f29286fe0bb1bd32940ff161933cdee7103adbda9fb1e7678
+"@milkdown/exception@npm:7.23.1":
+  version: 7.23.1
+  resolution: "@milkdown/exception@npm:7.23.1"
+  checksum: 10/4a72f250ebd8bf1ef73fa9786c73fddb5ba4ea201b082e88e4dc01d0c1bfec1bcec1ec98a0d31f591e5bfb93cc26e4aded9243abd25360070fbca3133940f26e
   languageName: node
   linkType: hard
 
-"@milkdown/plugin-clipboard@npm:^7.23.0":
-  version: 7.23.0
-  resolution: "@milkdown/plugin-clipboard@npm:7.23.0"
+"@milkdown/plugin-clipboard@npm:^7.23.1":
+  version: 7.23.1
+  resolution: "@milkdown/plugin-clipboard@npm:7.23.1"
   dependencies:
-    "@milkdown/core": "npm:7.23.0"
-    "@milkdown/ctx": "npm:7.23.0"
-    "@milkdown/prose": "npm:7.23.0"
-    "@milkdown/utils": "npm:7.23.0"
-  checksum: 10/fd2648296ee85bdf1aae0840e263636649a901d03fccc1d5a70c2ab0320d34e8537223cb0507c7d1304b8a2579c55e37ac4fa8859029bafac5c38258ba36b029
+    "@milkdown/core": "npm:7.23.1"
+    "@milkdown/ctx": "npm:7.23.1"
+    "@milkdown/prose": "npm:7.23.1"
+    "@milkdown/utils": "npm:7.23.1"
+  checksum: 10/31a250d8b831c9294e350d745c953e6b5598bddad04d66155693c43c6d7fb25050cccc04b3a8c81983fb62e236789c4c22733b962c5f5401918004a49fc0c266
   languageName: node
   linkType: hard
 
-"@milkdown/plugin-history@npm:^7.23.0":
-  version: 7.23.0
-  resolution: "@milkdown/plugin-history@npm:7.23.0"
+"@milkdown/plugin-history@npm:^7.23.1":
+  version: 7.23.1
+  resolution: "@milkdown/plugin-history@npm:7.23.1"
   dependencies:
-    "@milkdown/core": "npm:7.23.0"
-    "@milkdown/ctx": "npm:7.23.0"
-    "@milkdown/prose": "npm:7.23.0"
-    "@milkdown/utils": "npm:7.23.0"
-  checksum: 10/dc7f6258e0775a6f1ddaeddfb2caadb7bfde4c47bf281f2f6e929f3a3194344365f2b8a56ad354c4ffd5a2f2e258d5e13ea14f8380d2b677fc7ea86c126e50c7
+    "@milkdown/core": "npm:7.23.1"
+    "@milkdown/ctx": "npm:7.23.1"
+    "@milkdown/prose": "npm:7.23.1"
+    "@milkdown/utils": "npm:7.23.1"
+  checksum: 10/e631d156b5dd60a358e0fc487b7a31ec0381d236e8addac65ac206f5c8b57dd56c8fd359050a8c9c7bfc0e35e51119a96000d2dc93277a5df350e9bfdd75dc7b
   languageName: node
   linkType: hard
 
-"@milkdown/plugin-listener@npm:^7.23.0":
-  version: 7.23.0
-  resolution: "@milkdown/plugin-listener@npm:7.23.0"
+"@milkdown/plugin-listener@npm:^7.23.1":
+  version: 7.23.1
+  resolution: "@milkdown/plugin-listener@npm:7.23.1"
   dependencies:
-    "@milkdown/core": "npm:7.23.0"
-    "@milkdown/ctx": "npm:7.23.0"
-    "@milkdown/prose": "npm:7.23.0"
+    "@milkdown/core": "npm:7.23.1"
+    "@milkdown/ctx": "npm:7.23.1"
+    "@milkdown/prose": "npm:7.23.1"
     "@types/lodash-es": "npm:^4.17.12"
     lodash-es: "npm:^4.17.21"
-  checksum: 10/ddbbcfc4ac51dda80c7e936cb371fdbb41f6892b3ea0ec8e3c950ef91ebddbe579f98e0622ed0de01905b79a8497e5788d51f5369d0fba657cef6976082246b5
+  checksum: 10/a0fd2dda96ee036d916edacb9327781d721ccef3eab996ba5a08aeda587c4bb3339a0af47ef15749cb33d241054068108185b8d47e91de3c6dabf8af1342f0ce
   languageName: node
   linkType: hard
 
-"@milkdown/preset-commonmark@npm:7.23.0, @milkdown/preset-commonmark@npm:^7.23.0":
-  version: 7.23.0
-  resolution: "@milkdown/preset-commonmark@npm:7.23.0"
+"@milkdown/preset-commonmark@npm:7.23.1, @milkdown/preset-commonmark@npm:^7.23.1":
+  version: 7.23.1
+  resolution: "@milkdown/preset-commonmark@npm:7.23.1"
   dependencies:
-    "@milkdown/core": "npm:7.23.0"
-    "@milkdown/ctx": "npm:7.23.0"
-    "@milkdown/exception": "npm:7.23.0"
-    "@milkdown/prose": "npm:7.23.0"
-    "@milkdown/transformer": "npm:7.23.0"
-    "@milkdown/utils": "npm:7.23.0"
+    "@milkdown/core": "npm:7.23.1"
+    "@milkdown/ctx": "npm:7.23.1"
+    "@milkdown/exception": "npm:7.23.1"
+    "@milkdown/prose": "npm:7.23.1"
+    "@milkdown/transformer": "npm:7.23.1"
+    "@milkdown/utils": "npm:7.23.1"
     remark-inline-links: "npm:^7.0.0"
     unist-util-visit: "npm:^5.0.0"
     unist-util-visit-parents: "npm:^6.0.1"
-  checksum: 10/3df67f50dde8686529da210f758569044fb25721625498b706af3752fd37a3e29308eae9836a3bbb04c16cd3916ece89a4b2854572bfe055b90150d0cb1d882b
+  checksum: 10/94c4e0c6cf5f4cc44a44ba0779d7341c1b80f04d936f869fbf887efb987e19bc4add938dfcfa2483b30a84c45fb02be4c36a73305da25c2f9765cb5f1b50b2e0
   languageName: node
   linkType: hard
 
-"@milkdown/preset-gfm@npm:^7.23.0":
-  version: 7.23.0
-  resolution: "@milkdown/preset-gfm@npm:7.23.0"
+"@milkdown/preset-gfm@npm:^7.23.1":
+  version: 7.23.1
+  resolution: "@milkdown/preset-gfm@npm:7.23.1"
   dependencies:
-    "@milkdown/core": "npm:7.23.0"
-    "@milkdown/ctx": "npm:7.23.0"
-    "@milkdown/exception": "npm:7.23.0"
-    "@milkdown/preset-commonmark": "npm:7.23.0"
-    "@milkdown/prose": "npm:7.23.0"
-    "@milkdown/transformer": "npm:7.23.0"
-    "@milkdown/utils": "npm:7.23.0"
+    "@milkdown/core": "npm:7.23.1"
+    "@milkdown/ctx": "npm:7.23.1"
+    "@milkdown/exception": "npm:7.23.1"
+    "@milkdown/preset-commonmark": "npm:7.23.1"
+    "@milkdown/prose": "npm:7.23.1"
+    "@milkdown/transformer": "npm:7.23.1"
+    "@milkdown/utils": "npm:7.23.1"
     prosemirror-safari-ime-span: "npm:^1.0.1"
     remark-gfm: "npm:^4.0.1"
-  checksum: 10/61860bde02a0b526b3150c60592b365aa511cb20d572bfea0b5acbe4ce48e51ec0913c5ff4a08aa21513cf4321be3a068f4c93984ec771b2e9108fbf6b6f5846
+  checksum: 10/773b970f2dad0d62f91a44d1ab01236fed5cf855633e92bb89d478c84c99a979efc7eae7ba474bc6dc306631cd203939ba8bb0b7ce4ab9d929b9d367c7c978f2
   languageName: node
   linkType: hard
 
-"@milkdown/prose@npm:7.23.0, @milkdown/prose@npm:^7.23.0":
-  version: 7.23.0
-  resolution: "@milkdown/prose@npm:7.23.0"
+"@milkdown/prose@npm:7.23.1, @milkdown/prose@npm:^7.23.1":
+  version: 7.23.1
+  resolution: "@milkdown/prose@npm:7.23.1"
   dependencies:
-    "@milkdown/exception": "npm:7.23.0"
+    "@milkdown/exception": "npm:7.23.1"
     prosemirror-changeset: "npm:^2.3.1"
     prosemirror-commands: "npm:^1.7.1"
     prosemirror-dropcursor: "npm:^1.8.2"
@@ -3141,33 +3157,33 @@ __metadata:
     prosemirror-tables: "npm:^1.8.1"
     prosemirror-transform: "npm:^1.10.5"
     prosemirror-view: "npm:^1.41.3"
-  checksum: 10/2e38dc6d109f2b31dabea05ade58687cb5c2376790c2866c18dab60d99385c18964a09fe864d44d92c74b40f0aadb45ebe8cda887d25bedf19222cfec21ed69e
+  checksum: 10/d9cd7977c78380bfc1e5b02325358b1263e60516f3f1a280c6bf5f02c5a0c7304b2f6d2e3a47b81b6245e8fb0823c863aceae65de57da505833a8ed851568a44
   languageName: node
   linkType: hard
 
-"@milkdown/transformer@npm:7.23.0, @milkdown/transformer@npm:^7.23.0":
-  version: 7.23.0
-  resolution: "@milkdown/transformer@npm:7.23.0"
+"@milkdown/transformer@npm:7.23.1, @milkdown/transformer@npm:^7.23.1":
+  version: 7.23.1
+  resolution: "@milkdown/transformer@npm:7.23.1"
   dependencies:
-    "@milkdown/exception": "npm:7.23.0"
-    "@milkdown/prose": "npm:7.23.0"
+    "@milkdown/exception": "npm:7.23.1"
+    "@milkdown/prose": "npm:7.23.1"
     remark: "npm:^15.0.1"
     unified: "npm:^11.0.3"
-  checksum: 10/a539b0d6ffcde73f9e4fe7b9923b475af888ec8d708ed4e6669d76669c957aa37e78b4ba86d98e453373fdae29616378cc9ab85d437874daf79f80b510622fce
+  checksum: 10/d3e73e47aaaf4be01ad2e854fe2035c15f0338066320e82a9ffd7ab4a437d5684294cf169b8f1741265d698439fe847fcba22649209058e0f8003e10a4534070
   languageName: node
   linkType: hard
 
-"@milkdown/utils@npm:7.23.0, @milkdown/utils@npm:^7.23.0":
-  version: 7.23.0
-  resolution: "@milkdown/utils@npm:7.23.0"
+"@milkdown/utils@npm:7.23.1, @milkdown/utils@npm:^7.23.1":
+  version: 7.23.1
+  resolution: "@milkdown/utils@npm:7.23.1"
   dependencies:
-    "@milkdown/core": "npm:7.23.0"
-    "@milkdown/ctx": "npm:7.23.0"
-    "@milkdown/exception": "npm:7.23.0"
-    "@milkdown/prose": "npm:7.23.0"
-    "@milkdown/transformer": "npm:7.23.0"
+    "@milkdown/core": "npm:7.23.1"
+    "@milkdown/ctx": "npm:7.23.1"
+    "@milkdown/exception": "npm:7.23.1"
+    "@milkdown/prose": "npm:7.23.1"
+    "@milkdown/transformer": "npm:7.23.1"
     nanoid: "npm:^6.0.0"
-  checksum: 10/16f801afcfecde728b77e047e53899e9cac8358b2e308d728dafb1bc5025c7c17a36504853e6ec7175186311f899b0882cf27cb655b6320b9a8ccb6a931679b7
+  checksum: 10/a244a2809ed5022f15dda7b538f9de7cf49f5d5a4e1947fe5219b8f0672fd7df95a2250d100c461f9802451e1ffc2fdbfe6e3268b75fa7b6cceecbcd6d431195
   languageName: node
   linkType: hard
 
@@ -3481,12 +3497,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@pothos/core@npm:^4.18.0":
-  version: 4.18.0
-  resolution: "@pothos/core@npm:4.18.0"
+"@pothos/core@npm:^4.18.1":
+  version: 4.18.1
+  resolution: "@pothos/core@npm:4.18.1"
   peerDependencies:
     graphql: ^16.10.0 || ^17.0.0
-  checksum: 10/982ebdfa81ca64b9d81e125ae7db9b12c7d7bf3d101a6afa4d04305abec471f485ce4c401933aad7b0eb93af49302d137cfc4bc4d8b1c0e6d2194362a99967b3
+  checksum: 10/f759e17d0da90cb3bfd7baec54a7fba2ed59e66c09e112d8cfc5c8d34824038ac4978848c91f8c06757eca1c8149b9e84a983f2fe63943bf72758939d9cd30df
   languageName: node
   linkType: hard
 
@@ -3500,11 +3516,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@pothos/plugin-prisma@npm:^4.17.3":
-  version: 4.17.3
-  resolution: "@pothos/plugin-prisma@npm:4.17.3"
+"@pothos/plugin-prisma@npm:^4.17.4":
+  version: 4.17.4
+  resolution: "@pothos/plugin-prisma@npm:4.17.4"
   dependencies:
-    "@pothos/selection-mapper": "npm:0.3.0"
+    "@pothos/selection-mapper": "npm:0.3.1"
     "@prisma/generator-helper": "npm:^7.7.0"
   peerDependencies:
     "@pothos/core": "*"
@@ -3512,7 +3528,7 @@ __metadata:
     graphql: ^16.10.0 || ^17.0.0
   bin:
     prisma-pothos-types: bin/generator.js
-  checksum: 10/daee044b41916841d36c77cc77b4efb42f71c289c72a728c45a4e61cee9aa5a7f0038ff0c8efd4acee5698308f02c41f0b566d8919ffb996df7424ccc36b5cd6
+  checksum: 10/0aa3bd62c417772cee56d1387ca9cbb4b0c187fb444be418b3b24cd66ac40f1ec91f0ee966a011e613831d5b2b375c4df47bf7119d88f55abff6cff54fd6a7b9
   languageName: node
   linkType: hard
 
@@ -3526,13 +3542,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@pothos/selection-mapper@npm:0.3.0":
-  version: 0.3.0
-  resolution: "@pothos/selection-mapper@npm:0.3.0"
+"@pothos/selection-mapper@npm:0.3.1":
+  version: 0.3.1
+  resolution: "@pothos/selection-mapper@npm:0.3.1"
   peerDependencies:
     "@pothos/core": "*"
     graphql: ^16.10.0 || ^17.0.0
-  checksum: 10/287bee222a257e254495f37cda013216f9be40012695bbd88d289f0061959287d7b63097234889c93ed7e62f088f4e02959bde79a1393ca25d9ecfa391effd4a
+  checksum: 10/ed43413555361a305086476dab500ccfffa18287c32a68dcb0914dcd889920cbcac7f805174f721b71cd33ef936f0d2af592e8170402cc27a7742be873e854b6
   languageName: node
   linkType: hard
 
@@ -3837,18 +3853,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rc-component/drawer@npm:~1.4.2":
-  version: 1.4.2
-  resolution: "@rc-component/drawer@npm:1.4.2"
+"@rc-component/drawer@npm:~1.4.3":
+  version: 1.4.3
+  resolution: "@rc-component/drawer@npm:1.4.3"
   dependencies:
     "@rc-component/motion": "npm:^1.1.4"
     "@rc-component/portal": "npm:^2.1.3"
-    "@rc-component/util": "npm:^1.9.0"
+    "@rc-component/util": "npm:^1.11.1"
     clsx: "npm:^2.1.1"
   peerDependencies:
     react: ">=18.0.0"
     react-dom: ">=18.0.0"
-  checksum: 10/add3c09b58e91fb38d610fdbc8bbe17746a00a6dcdfa3f60f25c989c9ae22b02bbeff77c18e6ca96b59db6c18ac46e2f5088fd5c2fcf6abd26036d259f23855e
+  checksum: 10/124871665bbc8d5d2fe6b6db988959f8528c33ee388c8fd49e82366d71ac51d16cc78825fd62e502572c262fa60efe426dce07b4157e534a1ee3eae5f52ecdf0
   languageName: node
   linkType: hard
 
@@ -4411,8 +4427,8 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@relaytour/database@workspace:packages/database"
   dependencies:
-    "@pothos/core": "npm:^4.18.0"
-    "@pothos/plugin-prisma": "npm:^4.17.3"
+    "@pothos/core": "npm:^4.18.1"
+    "@pothos/plugin-prisma": "npm:^4.17.4"
     "@prisma/client": "npm:^6.19.0"
     "@types/node": "npm:^24.13.0"
     graphql: "npm:^16.14.0"
@@ -4443,23 +4459,23 @@ __metadata:
     "@lingui/format-po": "npm:~6.12.0"
     "@lingui/react": "npm:~6.12.0"
     "@lingui/vite-plugin": "npm:~6.12.0"
-    "@milkdown/core": "npm:^7.23.0"
-    "@milkdown/ctx": "npm:^7.23.0"
-    "@milkdown/plugin-clipboard": "npm:^7.23.0"
-    "@milkdown/plugin-history": "npm:^7.23.0"
-    "@milkdown/plugin-listener": "npm:^7.23.0"
-    "@milkdown/preset-commonmark": "npm:^7.23.0"
-    "@milkdown/preset-gfm": "npm:^7.23.0"
-    "@milkdown/prose": "npm:^7.23.0"
-    "@milkdown/transformer": "npm:^7.23.0"
-    "@milkdown/utils": "npm:^7.23.0"
+    "@milkdown/core": "npm:^7.23.1"
+    "@milkdown/ctx": "npm:^7.23.1"
+    "@milkdown/plugin-clipboard": "npm:^7.23.1"
+    "@milkdown/plugin-history": "npm:^7.23.1"
+    "@milkdown/plugin-listener": "npm:^7.23.1"
+    "@milkdown/preset-commonmark": "npm:^7.23.1"
+    "@milkdown/preset-gfm": "npm:^7.23.1"
+    "@milkdown/prose": "npm:^7.23.1"
+    "@milkdown/transformer": "npm:^7.23.1"
+    "@milkdown/utils": "npm:^7.23.1"
     "@relaytour/commun": "workspace:*"
     "@relaytour/tokens": "workspace:*"
     "@types/papaparse": "npm:^5.5.2"
     "@types/react": "npm:^19.3.0"
     "@types/react-dom": "npm:^19.3.0"
     "@vitejs/plugin-react": "npm:^5.2.0"
-    antd: "npm:^6.7.1"
+    antd: "npm:^6.7.2"
     eslint: "npm:^10.15.0"
     eslint-plugin-lingui: "npm:~0.16.0"
     eslint-plugin-react-hooks: "npm:^7.1.1"
@@ -4467,7 +4483,7 @@ __metadata:
     globals: "npm:^17.14.0"
     graphql: "npm:^16.14.0"
     graphql-sse: "npm:^2.6.4"
-    mdast-util-to-markdown: "npm:^2.2.4"
+    mdast-util-to-markdown: "npm:^2.2.5"
     papaparse: "npm:^5.7.1"
     pdfjs-dist: "npm:^6.5.438"
     react: "npm:^19.3.1"
@@ -4488,15 +4504,15 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@relaytour/server@workspace:packages/server"
   dependencies:
-    "@apollo/server": "npm:^5.5.1"
+    "@apollo/server": "npm:^5.5.2"
     "@as-integrations/express5": "npm:^1.1.2"
     "@lingui/cli": "npm:~6.12.0"
     "@lingui/conf": "npm:~6.12.0"
     "@lingui/core": "npm:~6.12.0"
     "@lingui/format-po": "npm:~6.12.0"
-    "@pothos/core": "npm:^4.18.0"
+    "@pothos/core": "npm:^4.18.1"
     "@pothos/plugin-complexity": "npm:^4.2.3"
-    "@pothos/plugin-prisma": "npm:^4.17.3"
+    "@pothos/plugin-prisma": "npm:^4.17.4"
     "@pothos/plugin-scope-auth": "npm:^4.5.0"
     "@prisma/client": "npm:^6.19.0"
     "@relaytour/commun": "workspace:*"
@@ -4509,7 +4525,7 @@ __metadata:
     "@types/turndown": "npm:^5.0.6"
     "@types/web-push": "npm:^3.6.4"
     "@xmldom/xmldom": "npm:^0.9.10"
-    better-auth: "npm:1.7.27"
+    better-auth: "npm:1.7.28"
     bullmq: "npm:^5.80.0"
     cors: "npm:^2.8.6"
     express: "npm:^5.3.0"
@@ -5718,9 +5734,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"antd@npm:^6.7.1":
-  version: 6.7.1
-  resolution: "antd@npm:6.7.1"
+"antd@npm:^6.7.2":
+  version: 6.7.2
+  resolution: "antd@npm:6.7.2"
   dependencies:
     "@ant-design/colors": "npm:^8.0.1"
     "@ant-design/cssinjs": "npm:~2.1.2"
@@ -5734,7 +5750,7 @@ __metadata:
     "@rc-component/collapse": "npm:~1.3.0"
     "@rc-component/color-picker": "npm:~3.1.1"
     "@rc-component/dialog": "npm:~1.10.0"
-    "@rc-component/drawer": "npm:~1.4.2"
+    "@rc-component/drawer": "npm:~1.4.3"
     "@rc-component/dropdown": "npm:~2.0.1"
     "@rc-component/form": "npm:~1.8.6"
     "@rc-component/image": "npm:~1.10.0"
@@ -5773,7 +5789,7 @@ __metadata:
   peerDependencies:
     react: ">=18.0.0"
     react-dom: ">=18.0.0"
-  checksum: 10/6a55a82300d0850be30b865099b5fa075c57d60d84f75327da0d6108a91613c651794ab54d8a3ac23b4500eb3c3fa910c87a35f4c76a3cbe70b695a331e83f35
+  checksum: 10/11c2ffe7adbc9d6b9d3b2ea9afd6e33e8f2fe279984e06f81f9288b7a8c0d49c49840bcdc68315e2b727a3ba7bce2b9ca32940177ab26d6ce5cf4669c2f603c0
   languageName: node
   linkType: hard
 
@@ -5909,17 +5925,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"better-auth@npm:1.7.27":
-  version: 1.7.27
-  resolution: "better-auth@npm:1.7.27"
+"better-auth@npm:1.7.28":
+  version: 1.7.28
+  resolution: "better-auth@npm:1.7.28"
   dependencies:
-    "@better-auth/core": "npm:1.7.27"
-    "@better-auth/drizzle-adapter": "npm:1.7.27"
-    "@better-auth/kysely-adapter": "npm:1.7.27"
-    "@better-auth/memory-adapter": "npm:1.7.27"
-    "@better-auth/mongo-adapter": "npm:1.7.27"
-    "@better-auth/prisma-adapter": "npm:1.7.27"
-    "@better-auth/telemetry": "npm:1.7.27"
+    "@better-auth/core": "npm:1.7.28"
+    "@better-auth/drizzle-adapter": "npm:1.7.28"
+    "@better-auth/kysely-adapter": "npm:1.7.28"
+    "@better-auth/memory-adapter": "npm:1.7.28"
+    "@better-auth/mongo-adapter": "npm:1.7.28"
+    "@better-auth/prisma-adapter": "npm:1.7.28"
+    "@better-auth/telemetry": "npm:1.7.28"
     "@better-auth/utils": "npm:0.5.1"
     "@better-fetch/fetch": "npm:1.3.3"
     "@noble/ciphers": "npm:^2.2.0"
@@ -5986,7 +6002,7 @@ __metadata:
       optional: true
     vue:
       optional: true
-  checksum: 10/39eebfc504149fda32511749e345419a26e3cafccaefe6699a1c35bafbdfddf03c53341e1afafdba5e3a98009a70a49cff255c57e85706aac95e0f8531000446
+  checksum: 10/85aec035e83868c653ce7fba7d9547cd639608f37dba198796d0ce992cc44bc99df5340a140efad87a78df4af01e5a3b5796bdb53549807390faa44487b793e2
   languageName: node
   linkType: hard
 
@@ -9864,7 +9880,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mdast-util-to-markdown@npm:^2.0.0, mdast-util-to-markdown@npm:^2.2.4":
+"mdast-util-to-markdown@npm:^2.0.0":
   version: 2.2.4
   resolution: "mdast-util-to-markdown@npm:2.2.4"
   dependencies:
@@ -9880,6 +9896,25 @@ __metadata:
     unist-util-visit: "npm:^5.0.0"
     zwitch: "npm:^2.0.0"
   checksum: 10/dc27abdc5d48d8cf0aa9aa6d5646a72c58b68d5b6b62093cc1fa17bf92a4fc64f998faa8b6cddcda5971beb4d27b33b98065b6914272ac63cc812aed6091dbca
+  languageName: node
+  linkType: hard
+
+"mdast-util-to-markdown@npm:^2.2.5":
+  version: 2.2.5
+  resolution: "mdast-util-to-markdown@npm:2.2.5"
+  dependencies:
+    "@types/mdast": "npm:^4.0.0"
+    "@types/unist": "npm:^3.0.0"
+    longest-streak: "npm:^3.0.0"
+    mdast-util-phrasing: "npm:^4.0.0"
+    mdast-util-to-string: "npm:^4.0.0"
+    micromark-util-character: "npm:^2.0.0"
+    micromark-util-classify-character: "npm:^2.0.0"
+    micromark-util-decode-string: "npm:^2.0.0"
+    micromark-util-html-tag-name: "npm:^2.0.0"
+    unist-util-visit: "npm:^5.0.0"
+    zwitch: "npm:^2.0.0"
+  checksum: 10/24b65e09ee9a6a288cd32dcad2866acbc9446a6652d64aca9abf4c2e21d97933a3fc95e89bd09d51d57bf1057ed4b0af8aa3d131f9cfd3e6574ea58e45a0b092
   languageName: node
   linkType: hard
 
