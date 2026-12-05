@@ -5,6 +5,25 @@
   "version": "0.38.0",
   "versions": [
     {
+      "version": null,
+      "notes": [
+        {
+          "id": "2026-12-05-orga-le-site-publie-sa-politique-de-confidentialite",
+          "date": "2026-12-05",
+          "type": "interne",
+          "audience": "interne",
+          "role": null,
+          "etat": "prevu",
+          "fr": {
+            "titre": "Le site publie sa politique de confidentialité",
+            "texte": "Le site relaytour.org publie sa politique de confidentialité, en français et en anglais. Elle décrit l'hébergement par GitHub Pages, les préférences gardées dans le navigateur, les mails envoyés aux adresses du projet et vos droits. Le pied de page de la présentation et de la page « Hébergement » renvoie vers elle.",
+            "migration": null
+          },
+          "en": null
+        }
+      ]
+    },
+    {
       "version": "0.38.0",
       "notes": [
         {
