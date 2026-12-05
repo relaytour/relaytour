@@ -18,3 +18,5 @@ fr:
 Pages `site/mentions-legales.html`, `site/confidentialite.html` et leurs versions
 anglaises sous `site/en/`. Le site ne dépose aucun cookie, ne mesure pas l'audience
 et ne charge aucune ressource tierce.
+La politique indique aussi qu'une copie des mails reçus aux adresses du projet
+est transférée vers une messagerie Gmail, traitée par Google aux États-Unis.
