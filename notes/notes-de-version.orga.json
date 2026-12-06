@@ -8,6 +8,20 @@
       "version": null,
       "notes": [
         {
+          "id": "2026-12-06-orga-react-router-cross-spawn-et-tar-passent-sur-des-versions-corr",
+          "date": "2026-12-06",
+          "type": "securite",
+          "audience": "interne",
+          "role": null,
+          "etat": "prevu",
+          "fr": {
+            "titre": "React Router, cross-spawn et tar passent sur des versions corrigées",
+            "texte": "L'espace organisateur passe sur React Router 7.18.7, qui corrige deux failles de déni de service. cross-spawn passe en 7.1.2 et tar en 8.1.2. Ces deux paquets ne servent qu'à l'installation et à la construction. L'audit des dépendances de la CI bloquait toute PR depuis le 2026-12-05.",
+            "migration": null
+          },
+          "en": null
+        },
+        {
           "id": "2026-12-05-orga-le-site-publie-sa-politique-de-confidentialite",
           "date": "2026-12-05",
           "type": "interne",
