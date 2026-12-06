@@ -65,6 +65,7 @@
   },
   "license": "AGPL-3.0-only",
   "resolutions": {
-    "effect@npm:3.21.0": "3.22.4"
+    "effect@npm:3.21.0": "3.22.4",
+    "tar@npm:^7.4.3": "^8.1.2"
   }
 }
