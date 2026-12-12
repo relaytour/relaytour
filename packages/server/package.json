@@ -56,7 +56,7 @@
     "turndown": "^7.2.5",
     "turndown-plugin-gfm": "^1.0.2",
     "undici": "^7.29.1",
-    "web-push": "^3",
+    "web-push": "^4",
     "yaml": "^2.8.1",
     "zod": "^4.6.7"
   },
