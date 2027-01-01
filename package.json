@@ -51,17 +51,17 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@huggingface/transformers": "4.3.2",
+    "@huggingface/transformers": "4.4.0",
     "@types/node": "^24.13.0",
     "cheerio": "1.2.0",
-    "concurrently": "^10.0.7",
-    "eslint": "^10.15.0",
-    "eslint-config-prettier": "^10.1.0",
-    "globals": "^17.14.0",
+    "concurrently": "^10.1.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.1",
     "pagefind": "1.6.0",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.3",
     "typescript": "~5.9.0",
-    "typescript-eslint": "^8.73.0"
+    "typescript-eslint": "^8.79.0"
   },
   "license": "AGPL-3.0-only",
   "resolutions": {
